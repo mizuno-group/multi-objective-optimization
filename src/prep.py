@@ -260,7 +260,7 @@ def for_lookup_val(data):
         ecfp.append(fp)
     
     # scaling phisical property
-    logp = list(data.iloc[:,4])
+    logp = list(data.iloc[:,3])
     tpsa = list(data.iloc[:,4])
     logp_z = robust_z(logp) 
     tpsa_z = robust_z(tpsa)
